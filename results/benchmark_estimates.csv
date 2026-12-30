@@ -1,0 +1,6 @@
+model,quantization,approx_weights_gb,est_total_mem_gb_low,est_total_mem_gb_high,target_tier,measurement_status,notes
+Qwen2.5-7B-Instruct,Q4_K_M,4.7,5.9,6.3,Tier 0/1,estimated_from_formula,No live GPU/Colab run; sizing only
+Qwen2.5-7B-Instruct,Q8_0,8.1,9.7,10.9,Tier 1,estimated_from_formula,Higher memory headroom required
+Llama-3.1-8B-Instruct,Q4_K_M,4.9,6.1,6.6,Tier 0/1,estimated_from_formula,Needs live abstention check
+Qwen2.5-14B-Instruct,Q4_K_M,9.0,11.2,12.1,Tier 1/2,estimated_from_formula,Watch KV-cache growth under concurrency
+Qwen2.5-32B-Instruct,Q4_K_M,19.8,24.8,26.7,Tier 2,estimated_from_formula,Requires dedicated high-VRAM server

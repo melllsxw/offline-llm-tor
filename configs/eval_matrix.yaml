@@ -1,0 +1,33 @@
+project: offline-llm-tor
+task_id: H1
+track: Offline LLM Deployment
+environment:
+  target_runtimes:
+    - llama.cpp
+    - ollama
+    - vllm
+  context_lengths:
+    - 2048
+    - 4096
+    - 8192
+  concurrency_levels:
+    - 1
+    - 4
+
+models:
+  - name: Qwen2.5-7B-Instruct
+    quantizations: [Q4_K_M, Q8_0]
+    target_tier: Tier 0 / Tier 1
+  - name: Llama-3.1-8B-Instruct
+    quantizations: [Q4_K_M, Q8_0]
+    target_tier: Tier 0 / Tier 1
+  - name: Qwen2.5-14B-Instruct
+    quantizations: [Q4_K_M]
+    target_tier: Tier 1 / Tier 2
+
+metrics:
+  - ttft_ms
+  - tokens_per_sec
+  - peak_vram_gb
+  - refusal_accuracy
+  - determinism_score

@@ -1,0 +1,4 @@
+tier,hardware_profile,vram_or_ram_gb,recommended_models,quantization,approx_weights_gb,estimated_total_mem_gb,target_use_case
+Tier 0,CPU workstation or entry T4 GPU,16-32,3B-8B (Qwen 2.5 / Llama 3.1 / Mistral),Q4_K_M,2.2-5.0,3.0-6.8,Single-student local testing & code explanations
+Tier 1,Mid-range lab GPU (RTX 3090/4090),24,7B-14B (Qwen 2.5 / Mistral),Q4_K_M / Q8_0,4.8-15.0,6.2-19.5,Departmental lab server & multi-turn RAG demos
+Tier 2,Dedicated server GPU (A6000 / A100),48-80,14B-32B (Qwen 2.5 / Llama 3.1),Q4_K_M / Q8_0,15.0-34.0,19.5-44.0,Concurrent classroom serving via vLLM
