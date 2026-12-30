@@ -1,5 +1,4 @@
-# offline-llm-tor
-Offline LLM comparative analysis and ToR.
+
 # Offline LLM Deployment - Comparative Analysis & ToR (`H1`)
 
 Standalone internship repository for **Task H1** (Offline LLM Deployment comparative analysis and Terms of Reference), **Dec 7–31, 2026**.
