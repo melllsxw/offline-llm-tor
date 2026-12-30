@@ -1,7 +1,7 @@
 # Technical Specification (ToR): Local / Offline LLM Deployment for University Use
 
 **Status:** Working draft v1.0 (for lab validation in Jan 2027)  
-**Scope:** Task H1 — comparative evaluation and deployment specification for local/offline LLMs.
+**Scope:** Task H1 - comparative evaluation and deployment specification for local/offline LLMs.
 
 ## 1. Problem & Boundary
 Universities often need LLM assistants for drafting, code hints, and internal Q&A without sending course materials, drafts, or student identifiers to third-party APIs. Purely offline execution is not required during research/benchmarking, but **runtime serving in the target lab must operate without external API calls**.
